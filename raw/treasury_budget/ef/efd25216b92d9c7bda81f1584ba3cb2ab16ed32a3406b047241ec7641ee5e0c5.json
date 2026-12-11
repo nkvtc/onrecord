@@ -1,0 +1,344 @@
+{
+ "fiscal_year": 2027,
+ "response": {
+  "data": [
+   {
+    "classification_desc": "Receipts",
+    "classification_id": "59901588",
+    "current_fytd_rcpt_outly_amt": "null",
+    "parent_id": "null",
+    "print_order_nbr": "1",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "1"
+   },
+   {
+    "classification_desc": "Individual Income Taxes",
+    "classification_id": "59901589",
+    "current_fytd_rcpt_outly_amt": "365974521975.26",
+    "parent_id": "59901588",
+    "print_order_nbr": "2",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Corporation Income Taxes",
+    "classification_id": "59901590",
+    "current_fytd_rcpt_outly_amt": "16653598327.12",
+    "parent_id": "59901588",
+    "print_order_nbr": "3",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Social Insurance and Retirement Receipts:",
+    "classification_id": "59901591",
+    "current_fytd_rcpt_outly_amt": "null",
+    "parent_id": "59901588",
+    "print_order_nbr": "4",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Employment and General Retirement",
+    "classification_id": "59901592",
+    "current_fytd_rcpt_outly_amt": "268146857933.54",
+    "parent_id": "59901591",
+    "print_order_nbr": "5",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "3"
+   },
+   {
+    "classification_desc": "Unemployment Insurance",
+    "classification_id": "59901593",
+    "current_fytd_rcpt_outly_amt": "6667510150.15",
+    "parent_id": "59901591",
+    "print_order_nbr": "6",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "3"
+   },
+   {
+    "classification_desc": "Other Retirement",
+    "classification_id": "59901594",
+    "current_fytd_rcpt_outly_amt": "1364280417.53",
+    "parent_id": "59901591",
+    "print_order_nbr": "7",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "3"
+   },
+   {
+    "classification_desc": "Excise Taxes",
+    "classification_id": "59901595",
+    "current_fytd_rcpt_outly_amt": "14515138847.29",
+    "parent_id": "59901588",
+    "print_order_nbr": "8",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Estate and Gift Taxes",
+    "classification_id": "59901596",
+    "current_fytd_rcpt_outly_amt": "6105260961.55",
+    "parent_id": "59901588",
+    "print_order_nbr": "9",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Customs Duties",
+    "classification_id": "59901597",
+    "current_fytd_rcpt_outly_amt": "39120452732.52",
+    "parent_id": "59901588",
+    "print_order_nbr": "10",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Miscellaneous Receipts",
+    "classification_id": "59901598",
+    "current_fytd_rcpt_outly_amt": "7491964503.72",
+    "parent_id": "59901588",
+    "print_order_nbr": "11",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Total",
+    "classification_id": "59901599",
+    "current_fytd_rcpt_outly_amt": "726039585848.68",
+    "parent_id": "59901588",
+    "print_order_nbr": "12",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Net Outlays",
+    "classification_id": "59901600",
+    "current_fytd_rcpt_outly_amt": "null",
+    "parent_id": "null",
+    "print_order_nbr": "13",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "1"
+   },
+   {
+    "classification_desc": "National Defense",
+    "classification_id": "59901601",
+    "current_fytd_rcpt_outly_amt": "205648949877.92",
+    "parent_id": "59901600",
+    "print_order_nbr": "14",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "International Affairs",
+    "classification_id": "59901602",
+    "current_fytd_rcpt_outly_amt": "7972998658.99",
+    "parent_id": "59901600",
+    "print_order_nbr": "15",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "General Science, Space, and Technology",
+    "classification_id": "59901603",
+    "current_fytd_rcpt_outly_amt": "6784157436.74",
+    "parent_id": "59901600",
+    "print_order_nbr": "16",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Energy",
+    "classification_id": "59901604",
+    "current_fytd_rcpt_outly_amt": "4061635681.20",
+    "parent_id": "59901600",
+    "print_order_nbr": "17",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Natural Resources and Environment",
+    "classification_id": "59901605",
+    "current_fytd_rcpt_outly_amt": "11316394251.69",
+    "parent_id": "59901600",
+    "print_order_nbr": "18",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Agriculture",
+    "classification_id": "59901606",
+    "current_fytd_rcpt_outly_amt": "23066003359.68",
+    "parent_id": "59901600",
+    "print_order_nbr": "19",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Commerce and Housing Credit",
+    "classification_id": "59901607",
+    "current_fytd_rcpt_outly_amt": "2965841261.90",
+    "parent_id": "59901600",
+    "print_order_nbr": "20",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Transportation",
+    "classification_id": "59901608",
+    "current_fytd_rcpt_outly_amt": "24532671091.44",
+    "parent_id": "59901600",
+    "print_order_nbr": "21",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Community and Regional Development",
+    "classification_id": "59901609",
+    "current_fytd_rcpt_outly_amt": "6989480916.04",
+    "parent_id": "59901600",
+    "print_order_nbr": "22",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Education, Training, Employment, and Social Services",
+    "classification_id": "59901610",
+    "current_fytd_rcpt_outly_amt": "22725762180.86",
+    "parent_id": "59901600",
+    "print_order_nbr": "23",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Health",
+    "classification_id": "59901611",
+    "current_fytd_rcpt_outly_amt": "173025287225.00",
+    "parent_id": "59901600",
+    "print_order_nbr": "24",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Medicare",
+    "classification_id": "59901612",
+    "current_fytd_rcpt_outly_amt": "201140678554.74",
+    "parent_id": "59901600",
+    "print_order_nbr": "25",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Income Security",
+    "classification_id": "59901613",
+    "current_fytd_rcpt_outly_amt": "96670390272.99",
+    "parent_id": "59901600",
+    "print_order_nbr": "26",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Social Security",
+    "classification_id": "59901614",
+    "current_fytd_rcpt_outly_amt": "284809386162.61",
+    "parent_id": "59901600",
+    "print_order_nbr": "27",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Veterans Benefits and Services",
+    "classification_id": "59901615",
+    "current_fytd_rcpt_outly_amt": "70944940987.71",
+    "parent_id": "59901600",
+    "print_order_nbr": "28",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Administration of Justice",
+    "classification_id": "59901616",
+    "current_fytd_rcpt_outly_amt": "17158798614.54",
+    "parent_id": "59901600",
+    "print_order_nbr": "29",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "General Government",
+    "classification_id": "59901617",
+    "current_fytd_rcpt_outly_amt": "7081581820.09",
+    "parent_id": "59901600",
+    "print_order_nbr": "30",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Net Interest",
+    "classification_id": "59901618",
+    "current_fytd_rcpt_outly_amt": "210198965803.14",
+    "parent_id": "59901600",
+    "print_order_nbr": "31",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Undistributed Offsetting Receipts",
+    "classification_id": "59901620",
+    "current_fytd_rcpt_outly_amt": "-64413091954.09",
+    "parent_id": "59901600",
+    "print_order_nbr": "32",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   },
+   {
+    "classification_desc": "Total",
+    "classification_id": "59901621",
+    "current_fytd_rcpt_outly_amt": "1312680832203.19",
+    "parent_id": "59901600",
+    "print_order_nbr": "33",
+    "record_date": "2026-11-30",
+    "sequence_level_nbr": "2"
+   }
+  ],
+  "links": {
+   "first": "&page%5Bnumber%5D=1&page%5Bsize%5D=2000",
+   "last": "&page%5Bnumber%5D=1&page%5Bsize%5D=2000",
+   "next": null,
+   "prev": null,
+   "self": "&page%5Bnumber%5D=1&page%5Bsize%5D=2000"
+  },
+  "meta": {
+   "count": 33,
+   "dataFormats": {
+    "classification_desc": "String",
+    "classification_id": "String",
+    "current_fytd_rcpt_outly_amt": "$10.20",
+    "parent_id": "String",
+    "print_order_nbr": "String",
+    "record_date": "YYYY-MM-DD",
+    "sequence_level_nbr": "String"
+   },
+   "dataTypes": {
+    "classification_desc": "STRING",
+    "classification_id": "STRING",
+    "current_fytd_rcpt_outly_amt": "CURRENCY",
+    "parent_id": "STRING",
+    "print_order_nbr": "STRING",
+    "record_date": "DATE",
+    "sequence_level_nbr": "STRING"
+   },
+   "labels": {
+    "classification_desc": "Classification Description",
+    "classification_id": "Classification ID",
+    "current_fytd_rcpt_outly_amt": "Current FYTD Receipt or Outlay Amount",
+    "parent_id": "Parent ID",
+    "print_order_nbr": "Print Order Sequence Number",
+    "record_date": "Record Date",
+    "sequence_level_nbr": "Sequence Level Number"
+   },
+   "total-count": 33,
+   "total-pages": 1
+  }
+ },
+ "table": 9
+}
