@@ -1,0 +1,74 @@
+<item>
+                <title>Science &amp; Tech Spotlight: AI Agent Harness</title>
+                <link>https://www.gao.gov/products/gao-27-109526</link>
+                <description>
+Why This Matters
+
+AI agents can accomplish increasingly complex goals but can also act unpredictably or maliciously. An AI harness helps the agent accomplish goals while also guiding its behavior, boosting its performance, and enabling oversight. An AI agent can be more reliable if its harness incorporates human approval mechanisms and the ability to observe a model’s actions.
+
+Key Takeaways
+
+
+	An AI agent consists of a large language model and a software harness that enables the agent to take action.
+	The harness takes directions from the model and lets it use other computer programs, but it can also monitor, manage, and constrain its actions.
+	Policymakers face questions about increased autonomy, human oversight, and responsibility for agentic AI.
+
+
+The Technology
+
+What is it?&amp;nbsp;An artificial intelligence (AI) harness is software that allows an AI agent to carry out tasks autonomously. It is one of two components of an AI agent, the other being a large language model. A model can respond to human requests, producing sophisticated outputs based on large amounts of information. But it cannot take further action without a harness.
+
+How does it work? To accomplish its goal (e.g., plan and book a trip), the harness repeatedly gives inputs to the model and receives outputs. Based on the outputs, it takes further actions, such as calling on external software tools, accessing data, applying rules, and providing information for human review (see fig. 1).
+
+Figure 1. AI Agent Harness and Related Components
+
+
+
+In this process, the harness takes the following steps:
+
+
+	Understand and plan. The harness splits the goal into computer tasks that run on the AI model (e.g., research travel destinations, access credit card). For each task, the harness will create a prompt for the model that explains the task and requests an output.
+	Access and manage. In response to model output, the harness gathers additional information by accessing computer programs (e.g., search travel website), databases (e.g., weather), and other resources. It also manages the model by checking which programs are approved and imposing other guardrails. It then reports its results to the model.
+	Assess outputs. The harness evaluates and stores outputs, allowing it to use past information to guide subsequent tasks as it works toward the goal (e.g., change hotel if first choice is sold out).
+	Iterate and complete. The harness creates a new prompt, repeats the second and third steps, and verifies model output. If an error occurs, it corrects the model or alerts the human user. It continues until it determines it has completed the goal, then reports back to the human user (e.g., provide itinerary and purchase flights).
+
+
+How mature is it? Harnesses date back to the emergence of agentic AI around 2022. The AI industry has recently focused more on harnesses given their ability to guide AI agent behavior. Modern harnesses can work with different models, and companies have begun offering customizable harnesses. The technology continues to evolve, but the industry has not yet established best practices for implementation, management, and security.
+
+Opportunities
+
+
+	Functionality and efficiency. Harnesses make AI agents functional, enabling longer, more automated work. A well-configured harness can improve agent performance and efficiency. They may also reduce operational costs by enabling a less expensive model to complete the same task.
+	Human oversight and guardrail enforcement. Harnesses can improve oversight by allowing humans to observe and control AI agent behavior. For example, harnesses can document the model’s proposed actions and decisions to determine if the model misinterprets or ignores policy. They also constrain how the model performs certain actions. For example, a well-designed harness can prevent the model from accessing the internet or specific websites.
+
+
+Challenges
+
+
+	Security and malicious use. Harnesses can introduce additional cybersecurity vulnerabilities. Bad actors could use a weakness in a harness to take control of an AI agent, or they could exploit its connections to other computer programs to access critical systems or sensitive data. Bad actors could also use a harness to bolster their own agents for illicit purposes, like automating large cyberattacks.
+	Compatibility and implementation. Some computer programs that an agent needs for functionality may not work well with a harness. Also, implementing and maintaining a harness could be complicated or costly.
+
+
+Policy Context and Questions
+
+
+	When are harness-based controls sufficient for AI agents, and when is backup and human oversight needed?
+	What standards or practices could help promote security in harness design?
+	Who should be responsible or liable if an AI agent causes harm?
+
+
+Selected GAO Work
+
+Science &amp;amp; Tech Spotlight: AI Agents, GAO-25-108519.
+
+AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense, GAO-27-108458.
+
+Selected Reference
+
+Australian Government, Australian Signals Directorate, Australian Cyber Security Centre, Agentic AI harnesses (Sep. 2026), https://www.cyber.gov.au/publication/agentic-ai-harnesses.
+
+For more information, contact Sarah Harvey at HarveyS@gao.gov.
+</description>
+                <pubDate>Fri, 11 Dec 2026 07:32:38 -0500</pubDate>
+                <guid isPermaLink="false">/products/gao-27-109526</guid>
+            </item>
